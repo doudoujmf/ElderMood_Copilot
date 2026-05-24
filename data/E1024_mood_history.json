@@ -1,0 +1,149 @@
+[
+  {
+    "snapshot_id": "seed-1",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-20T02:53:09",
+    "mood_state": "neutral",
+    "risk_score": 0.18,
+    "risk_level_hint": "very_low"
+  },
+  {
+    "snapshot_id": "seed-2",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-21T02:53:09",
+    "mood_state": "neutral",
+    "risk_score": 0.24,
+    "risk_level_hint": "low"
+  },
+  {
+    "snapshot_id": "seed-3",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-22T02:53:09",
+    "mood_state": "neutral",
+    "risk_score": 0.22,
+    "risk_level_hint": "low"
+  },
+  {
+    "snapshot_id": "seed-4",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-23T02:53:09",
+    "mood_state": "neutral",
+    "risk_score": 0.29,
+    "risk_level_hint": "low"
+  },
+  {
+    "snapshot_id": "seed-5",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-24T02:53:09",
+    "mood_state": "neutral",
+    "risk_score": 0.31,
+    "risk_level_hint": "low"
+  },
+  {
+    "snapshot_id": "dd00ee75-40da-4039-aa98-6866dcf4f792",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-25T02:52:42",
+    "mood_state": "low_mood_with_fatigue",
+    "mood_state_label": "低落伴疲劳",
+    "risk_score": 0.78,
+    "risk_level_hint": "high",
+    "signal_consistency": {
+      "consistency_level": "medium",
+      "consistent_signals": [
+        "face",
+        "location"
+      ],
+      "conflicting_signals": [],
+      "low_quality_signals": [
+        "voice"
+      ]
+    },
+    "risk_factors": [
+      {
+        "source": "face",
+        "factor": "面部情绪识别显示高概率悲伤（0.85）与焦虑（0.65），辅以低微笑强度、高眉部紧蹙与眼睑闭合，符合低落/焦虑状态；但图像遮挡严重，实际表情不可见，存在推断偏差风险。",
+        "severity": "high"
+      },
+      {
+        "source": "location",
+        "factor": "凌晨2:52仍处于房间内，社交暴露水平低，活动减少且 Routine Deviation Score 高（0.8），提示行为模式异常及潜在孤独或回避倾向。",
+        "severity": "high"
+      },
+      {
+        "source": "voice",
+        "factor": "语音模型未接入，无有效语音信号输入，无法评估情绪表达，导致多模态融合缺失关键维度。",
+        "severity": "high"
+      }
+    ],
+    "protective_factors": [
+      "基础健康状况稳定（认知完整、无痴呆、慢性病控制良好）",
+      "无急性疼痛或意识模糊迹象"
+    ],
+    "baseline_comparison": {
+      "has_profile_baseline": true,
+      "deviation_from_baseline": "significant",
+      "baseline_evidence": [
+        "基线情绪状态为‘stable’",
+        "当前时间点（凌晨2:52）非典型作息，结合姿态与环境，偏离日常规律显著"
+      ]
+    },
+    "confidence": 0.62,
+    "recommended_next_step": "建议人工介入确认：优先联系照护人员或家属，核实老人当前状态；若条件允许，可安排视频通话或现场探访；同时关注其夜间睡眠质量与情绪波动周期。",
+    "explanation": "面部分析显示高概率悲伤与焦虑，结合位置信息中低社交暴露与行为模式异常，构成中高风险组合；但因语音数据缺失、图像遮挡严重，综合判断置信度受限。需警惕长期情绪低落与社会隔离叠加带来的健康风险。"
+  },
+  {
+    "snapshot_id": "6039e1e0-c93d-4249-8112-00092e052422",
+    "elder_id": "E1024",
+    "timestamp": "2026-05-25T02:55:22",
+    "mood_state": "low_mood_with_fatigue",
+    "mood_state_label": "低落伴疲劳",
+    "risk_score": 0.78,
+    "risk_level_hint": "high",
+    "signal_consistency": {
+      "consistency_level": "medium",
+      "consistent_signals": [
+        "sadness",
+        "anxiety",
+        "social_withdrawal",
+        "low_social_exposure",
+        "long_stay_in_room"
+      ],
+      "conflicting_signals": [],
+      "low_quality_signals": [
+        "voice"
+      ]
+    },
+    "risk_factors": [
+      {
+        "source": "face",
+        "factor": "面部姿态与线索显示高悲伤/焦虑倾向（眼睑闭合、面部紧张、无微笑、掩面），但图像遮挡严重，仅靠行为推断；风险标志明确提示低落与社交退缩。",
+        "severity": "high"
+      },
+      {
+        "source": "location",
+        "factor": "长期待在房间、低社会暴露、活动减少、 Routine deviation score 高，符合孤独与退行性行为特征。",
+        "severity": "high"
+      },
+      {
+        "source": "voice",
+        "factor": "语音模型未接入，无有效情绪信号输入，导致多模态融合缺失关键维度，降低整体判断可靠性。",
+        "severity": "medium"
+      }
+    ],
+    "protective_factors": [
+      "图像质量良好（光照、清晰度）",
+      "位置识别准确（符合实际场景）",
+      "面部风险标志明确且一致"
+    ],
+    "baseline_comparison": {
+      "has_profile_baseline": false,
+      "deviation_from_baseline": "significant",
+      "baseline_evidence": [
+        "当前状态：长时间独处、低活动量、回避性姿态、高情绪风险标志；缺乏个人基线数据，无法量化变化幅度，但基于现有信号可判断显著偏离常态。"
+      ]
+    },
+    "confidence": 0.65,
+    "recommended_next_step": "建议人工介入评估，优先安排一次面对面关怀探访或电话沟通；若老人持续出现类似表现，应启动社区/家庭支持响应机制。",
+    "explanation": "面部信号显示明显悲伤与焦虑，结合位置信息中高隔离风险与低活动水平，构成‘低落伴疲劳’的综合情绪状态；语音信号缺失削弱了判断信心，但其余信号高度一致，风险评分达高危水平。需尽快进行人工确认与干预。"
+  }
+]

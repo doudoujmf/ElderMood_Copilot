@@ -1,0 +1,53 @@
+{
+  "dominant_emotion": "sadness",
+  "emotion_candidates": [
+    {
+      "emotion": "sadness",
+      "score": 0.85
+    },
+    {
+      "emotion": "fatigue",
+      "score": 0.65
+    },
+    {
+      "emotion": "anxiety",
+      "score": 0.55
+    },
+    {
+      "emotion": "disgust",
+      "score": 0.2
+    },
+    {
+      "emotion": "anger",
+      "score": 0.15
+    }
+  ],
+  "valence": -0.7,
+  "arousal": 0.45,
+  "facial_cues": {
+    "smile_intensity": 0.0,
+    "eye_openness": 0.2,
+    "frown_likelihood": 0.8,
+    "tearfulness_likelihood": 0.7,
+    "gaze_engagement": 0.1,
+    "facial_tension": 0.85,
+    "fatigue_likelihood": 0.6
+  },
+  "risk_flags": {
+    "low_mood": true,
+    "possible_anxiety": true,
+    "fatigue": true,
+    "possible_pain": false,
+    "confusion": false,
+    "social_withdrawal": true,
+    "acute_distress": true
+  },
+  "image_quality": {
+    "face_visible": false,
+    "lighting_quality": "good",
+    "occlusion_level": "partial",
+    "image_blur": "low"
+  },
+  "confidence": 0.85,
+  "free_text_observation": "老人双手掩面，头部低垂，面部被遮挡但可见明显低头姿态与手部动作，符合典型悲伤、焦虑或情绪崩溃表现；无明显微笑或眼神接触，整体呈现内向退缩状态。"
+}
